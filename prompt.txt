@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "Battery at 12 Percent: The Funniest One-Line Excuse": a program that writes the funniest one-line excuse a phone battery could give for dying at 12 percent (1-140 characters) to /output/entry.txt.
